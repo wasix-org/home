@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "home"
-version = "0.5.11"
+version = "0.5.11+wasix.1"
 dependencies = [
  "windows-sys",
 ]
